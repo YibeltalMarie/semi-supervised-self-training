@@ -8,11 +8,11 @@ model:
   arch: cnn
   width: 16
   hidden: 128
-  dropout: 0.5
+  dropout: 0.5            # chosen by cross-validation on the labelled seed only
 train:
   steps: 600              # same optimisation budget for every model
   batch_size: 128
-  lr: 1.0e-3
+  lr: 3.0e-3              # chosen by cross-validation on the labelled seed only
   weight_decay: 1.0e-4
   eval_batch_size: 1000
 stopping:
