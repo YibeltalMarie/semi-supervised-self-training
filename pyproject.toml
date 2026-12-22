@@ -40,3 +40,6 @@ target-version = "py310"
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
 ignore = ["B027", "RUF001", "RUF002", "RUF003"]  # optional hooks; Greek letters
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/build_slides.py" = ["E501"]  # slide text reads better unwrapped

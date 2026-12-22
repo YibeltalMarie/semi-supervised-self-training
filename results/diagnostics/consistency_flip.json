@@ -1,0 +1,52 @@
+{
+ "T-shirt/top": {
+  "predicted_on_original": 6001,
+  "predicted_on_mirrored": 6405,
+  "share_keeping_label": 0.9485085819030161
+ },
+ "Trouser": {
+  "predicted_on_original": 6563,
+  "predicted_on_mirrored": 6463,
+  "share_keeping_label": 0.948499161968612
+ },
+ "Pullover": {
+  "predicted_on_original": 5956,
+  "predicted_on_mirrored": 7356,
+  "share_keeping_label": 0.865849563465413
+ },
+ "Dress": {
+  "predicted_on_original": 6873,
+  "predicted_on_mirrored": 6831,
+  "share_keeping_label": 0.9196857267568748
+ },
+ "Coat": {
+  "predicted_on_original": 6893,
+  "predicted_on_mirrored": 5123,
+  "share_keeping_label": 0.6390541128681271
+ },
+ "Sandal": {
+  "predicted_on_original": 5857,
+  "predicted_on_mirrored": 3768,
+  "share_keeping_label": 0.5699163394229128
+ },
+ "Shirt": {
+  "predicted_on_original": 2746,
+  "predicted_on_mirrored": 3568,
+  "share_keeping_label": 0.6758922068463219
+ },
+ "Sneaker": {
+  "predicted_on_original": 5861,
+  "predicted_on_mirrored": 6633,
+  "share_keeping_label": 0.9423306602968776
+ },
+ "Bag": {
+  "predicted_on_original": 5736,
+  "predicted_on_mirrored": 13609,
+  "share_keeping_label": 0.8570432357043236
+ },
+ "Ankle boot": {
+  "predicted_on_original": 7414,
+  "predicted_on_mirrored": 144,
+  "share_keeping_label": 0.005395198273536552
+ }
+}

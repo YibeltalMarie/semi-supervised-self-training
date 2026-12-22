@@ -1,0 +1,17 @@
+Run,"Seed 0, final test acc. (%)","Seed 1, final test acc. (%)","Seed 2, final test acc. (%)"
+round 0 (shared by all runs),70.62,70.77,70.17
+tau_high,73.98,71.10,74.75
+tau_high (control),87.93,87.67,87.51
+tau_low,72.40,72.48,72.57
+tau_low (control),87.82,87.49,87.12
+tau_medium,72.86,72.92,73.88
+tau_medium (control),87.27,87.36,87.47
+topk_confidence,62.13,63.12,69.49
+topk_confidence (control),87.68,87.33,86.67
+topk_consistency,10.09,10.00,27.27
+topk_cotraining,63.55,63.77,65.72
+topk_ensemble,64.53,65.47,69.84
+topk_entropy,65.49,63.95,66.25
+topk_learned,64.08,65.04,64.73
+topk_margin,66.04,64.43,70.36
+topk_random,72.71,72.41,73.40

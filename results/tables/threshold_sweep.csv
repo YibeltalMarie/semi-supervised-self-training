@@ -1,0 +1,4 @@
+tau,"Accepted, round 1","Accepted, final","Pseudo acc., round 1 (%)","Pseudo acc., final (%)",Mean Δacc (points),Final test acc. (%),Gain (points),Worst class change,Breaks
+0.5,"59,033 ± 137","59,545 ± 55",71.8 ± 0.3,73.3 ± 0.3,+0.5 ± 0.0,72.5 ± 0.1,+2.0 ± 0.4,Shirt -5.1,no
+0.95,"46,144 ± 794","53,661 ± 892",79.9 ± 1.0,77.6 ± 1.0,+5.5 ± 0.5,73.2 ± 0.6,+2.7 ± 0.9,Shirt -10.9,B2
+0.999,"32,598 ± 1,003","47,153 ± 958",88.5 ± 1.7,81.4 ± 1.5,+10.9 ± 0.7,73.3 ± 1.9,+2.8 ± 2.2,Shirt -22.9,B2

@@ -1,0 +1,6 @@
+Sample,n,Purity (mean Δacc) and gain,Coverage (mean class entropy) and gain
+Shootout,24,-0.25,+0.76
+Shootout without consistency,21,-0.62,+0.64
+Threshold sweep,9,+0.12,+0.10
+All runs,33,-0.56,+0.86
+All runs without consistency,30,-0.80,+0.82

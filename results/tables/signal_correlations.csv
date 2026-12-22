@@ -1,0 +1,8 @@
+Signal,Within-run Spearman with pseudo-label acc.,"Positive runs, pseudo-label acc.",Within-run Spearman with test acc. (exploratory),"Positive runs, test acc. (exploratory)"
+Prediction agreement between rounds,+0.05 ± 0.59,20/33,+0.36 ± 0.53,25/33
+Mean confidence on the pool,+0.17 ± 0.78,22/33,+0.70 ± 0.39,31/33
+Confidence drift between rounds,-0.09 ± 0.54,13/33,-0.08 ± 0.52,13/33
+Mean margin on the pool,+0.15 ± 0.78,22/33,+0.68 ± 0.43,31/33
+Entropy of accepted class distribution,+0.16 ± 0.76,19/33,+0.43 ± 0.66,25/33
+Entropy of predicted class distribution,+0.11 ± 0.64,19/33,+0.03 ± 0.68,20/33
+Acceptance rate,-0.34 ± 0.82,3/9,+0.75 ± 0.60,8/9

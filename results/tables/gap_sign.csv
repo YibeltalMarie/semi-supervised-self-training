@@ -1,0 +1,5 @@
+Δacc of the round (points),Rounds,Rounds where accuracy rose,Mean accuracy change,…in round 1,…in later rounds
+about zero (≤ 0.5),45,71%,-1.33,+0.80,-1.48
+0.5 to 5,23,74%,-0.50,+0.84,-0.71
+5 to 10,30,67%,-1.44,+0.97,-1.71
+above 10,166,40%,-0.67,+0.53,-0.88
