@@ -1,0 +1,7 @@
+name: core
+seeds: [0, 1, 2]
+experiments:
+  - ../core/tau_medium.yaml
+  - ../core/tau_low.yaml
+  - ../core/tau_high.yaml
+controls_for: [tau_medium, tau_low, tau_high]

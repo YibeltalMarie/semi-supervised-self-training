@@ -1,0 +1,6 @@
+extends: ../base.yaml
+name: topk_consistency
+tier: extension
+description: "Filter shootout at an equal acceptance budget: consistency."
+filter: {name: consistency}
+acceptance: {kind: top_k, k: 20000}

@@ -1,0 +1,4 @@
+extends: tau_medium.yaml
+name: tau_high
+description: "Failure case, high setting: only extreme confidence is accepted."
+acceptance: {tau: 0.999}

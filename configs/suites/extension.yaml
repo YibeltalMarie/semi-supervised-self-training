@@ -1,0 +1,13 @@
+name: extension
+seeds: [0, 1, 2]
+experiments:
+  - ../extension/topk_confidence.yaml
+  - ../extension/topk_margin.yaml
+  - ../extension/topk_entropy.yaml
+  - ../extension/topk_consistency.yaml
+  - ../extension/topk_ensemble.yaml
+  - ../extension/topk_learned.yaml
+  - ../extension/topk_cotraining.yaml
+  - ../extension/topk_random.yaml
+# Every run accepts the same k, so one matched control serves the whole shootout.
+controls_for: [topk_confidence]

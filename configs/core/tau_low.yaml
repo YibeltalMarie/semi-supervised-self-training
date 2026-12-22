@@ -1,0 +1,4 @@
+extends: tau_medium.yaml
+name: tau_low
+description: "Failure case, low setting: almost everything is accepted."
+acceptance: {tau: 0.5}

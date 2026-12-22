@@ -1,0 +1,5 @@
+extends: ../base.yaml
+name: tau_medium
+description: The main self-training run, and the middle setting of the threshold sweep.
+filter: {name: confidence}
+acceptance: {kind: threshold, tau: 0.95}

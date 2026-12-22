@@ -1,0 +1,6 @@
+extends: ../base.yaml
+name: topk_cotraining
+tier: extension
+description: "Filter shootout at an equal acceptance budget: cotraining."
+filter: {name: cotraining}
+acceptance: {kind: top_k, k: 20000}

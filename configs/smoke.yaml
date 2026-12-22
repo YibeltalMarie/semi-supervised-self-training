@@ -1,0 +1,7 @@
+extends: base.yaml
+name: smoke
+tier: test
+data: {dataset: synthetic}
+train: {steps: 60, batch_size: 64}
+acceptance: {kind: threshold, tau: 0.3}
+stopping: {max_rounds: 2}

@@ -1,0 +1,6 @@
+extends: ../base.yaml
+name: topk_random
+tier: extension
+description: "Filter shootout at an equal acceptance budget: random."
+filter: {name: random}
+acceptance: {kind: top_k, k: 20000}

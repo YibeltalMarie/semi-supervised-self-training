@@ -1,0 +1,6 @@
+extends: ../base.yaml
+name: topk_learned
+tier: extension
+description: "Filter shootout at an equal acceptance budget: learned."
+filter: {name: learned}
+acceptance: {kind: top_k, k: 20000}

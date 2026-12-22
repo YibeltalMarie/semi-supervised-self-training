@@ -1,0 +1,6 @@
+extends: ../base.yaml
+name: topk_entropy
+tier: extension
+description: "Filter shootout at an equal acceptance budget: entropy."
+filter: {name: entropy}
+acceptance: {kind: top_k, k: 20000}

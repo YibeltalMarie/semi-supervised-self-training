@@ -1,0 +1,6 @@
+extends: ../base.yaml
+name: topk_confidence
+tier: extension
+description: "Filter shootout at an equal acceptance budget: confidence."
+filter: {name: confidence}
+acceptance: {kind: top_k, k: 20000}

@@ -1,0 +1,4 @@
+name: smoke
+seeds: [0, 1, 2]
+experiments: [../smoke.yaml]
+controls_for: [smoke]
