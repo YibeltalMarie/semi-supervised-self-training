@@ -82,7 +82,3 @@ presentation/       slides, built from the results by scripts/build_slides.py
 - [Requirements traceability](docs/TRACEABILITY.md)
 - [Mentor questions and answers](docs/MENTOR_QA.md)
 
-## Authorship
-
-The code, experiments and first drafts of the documents, predictions included, were produced with
-Claude (Anthropic). Whoever presents the work should review it and be able to defend it.
